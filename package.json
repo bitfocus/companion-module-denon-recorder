@@ -1,6 +1,6 @@
 {
 	"name": "denon-recorder",
-	"version": "3.0.2",
+	"version": "3.0.0",
 	"main": "index.js",
 	"type": "module",
 	"scripts": {
